@@ -34,7 +34,7 @@ git remote add origin https://blabla.git
 4. [FromVideo] Gherkin is a language to write acceptance criteria for user story. It makes it easy to translate the acceptance criteria into your test.
 
 ---
-### 7:05
+### [7:05]
 
 The test is now green and completed the second phase of TDD cycle which is make it Green==Pass.
 
@@ -68,12 +68,14 @@ Remeber, we make minimum change in the code to make the test pass.
 Theory tests are parameterized and can take outside input. Fact tests, however, are not parameterized and cannot take outside input.
 
 So far, **Empty Command Feature** is now implemented with no further tringulation to return the right value.
+
 ---
 ### Feature 2: Move Forward [9:16]
 
 \[8:30] recall, we make a hardcoded right solution to pass the test and then make **triangulation**
 
 A simple way to triangulate is to make parameterized test.
+
 ---
 ### [13:55]
 
