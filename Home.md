@@ -43,7 +43,7 @@ The third phase of TDD is: *Refactoring*
 by any mean
 
 ---
-### Trangulation in TDD \[]
+### Trangulation in TDD \[7:35]
 
 Previously, we provided the minimum possible implementation to the test to pass.
 
@@ -51,10 +51,34 @@ But this works only for one position: the starting one. What about different pos
 
 We need to make another test for different positions.
 
-Different combinations of same result or way is called *Trangulation* in TDD.
+Different combinations of same result or way is called **Trangulation** in TDD.
 
-*Triangulation* Technique in Depth
+**Triangulation** Technique in Depth
+
+
 The main goal of triangulation is to prove that the code is not general enough along some axis (class of tests) by writing a test and then making sure it passes. Effective application of the technique requires to prove and eliminate all such “weirdnesses” or non-generalities from the production code after each Red-Green-Refactor cycle for business requirements. This is, in fact, the 3rd cycle of Test-Driven-Development called Mini Cycle of TDD, it should be executed about every 10 minutes.
 
 More in https://www.tddfellow.com/blog/2016/08/31/getting-stuck-while-doing-tdd-part-3-triangulation-to-the-rescue/
 
+---
+Remeber, we make minimum change in the code to make the test pass.
+
+**Fact** *Vs* **Theory**
+
+Theory tests are parameterized and can take outside input. Fact tests, however, are not parameterized and cannot take outside input.
+
+So far, **Empty Command Feature** is now implemented with no further tringulation to return the right value.
+---
+### Feature 2: Move Forward [9:16]
+
+\[8:30] recall, we make a hardcoded right solution to pass the test and then make **triangulation**
+
+A simple way to triangulate is to make parameterized test.
+---
+### [13:55]
+
+Switch case in Object-Oriented is a code smell. It means that your code lacks polymorphism.
+
+It's an object-oriented abuser.
+
+Further read in https://refactoring.guru/smells/switch-statements
