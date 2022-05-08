@@ -84,3 +84,9 @@ Switch case in Object-Oriented is a code smell. It means that your code lacks po
 It's an object-oriented abuser.
 
 Further read in https://refactoring.guru/smells/switch-statements
+
+As mentioned in the link, the switch statements code smell is solved by the strategies
+
+1. Replace Type code with subclasses, or
+2. Replace Type code with State/Strategy, *which we will use in our course*
+
